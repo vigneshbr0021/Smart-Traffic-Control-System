@@ -33,11 +33,5 @@ Traditional fixed-timer traffic intersections waste fuel, increase idle delays, 
 * **Multi-Hop Green-Wave Mesh:** Corridor-wide synchronization for continuous emergency clearance[span_40](start_span)[span_40](end_span).
 * **Solar-Powered Deployment:** Off-grid operation for rural and infrastructure-constrained intersections[span_41](start_span)[span_41](end_span).
 
-## 👥 Team & Credits
-Developed as an Interdisciplinary Problem-Solving Project (`BIPRJ107`) at **East West Institute of Technology**[span_42](start_span)[span_42](end_span):
-* **Preetham K Gowda** (`1EW25IC041`)[span_43](start_span)[span_43](end_span)
-* **Gagan R** (`1EW25IC011`)[span_44](start_span)[span_44](end_span)
-* **Nisarga M** (`1EW25CI033`)[span_45](start_span)[span_45](end_span)
-* **Mithan B H** (`1EW25EC090`)[span_46](start_span)[span_46](end_span)
-* **Guided by:** Ms. Geetha K[span_47](start_span)[span_47](end_span)
-*
+
+
